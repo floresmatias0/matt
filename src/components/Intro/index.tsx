@@ -21,23 +21,20 @@ const Intro = ({title, subtitle, description}: Props) => {
 
   return (
     <div className="flex flex-col md:flex-row mt-6">
-      <div className="w-full md:w-6/12 mb-6 md:mr-12 lg:mr-32 md:mb-0">
-        <h2 className="pb-4 text-4xl md:text-4xl lg:text-6xl xl:text-7xl font-semibold text-clip text-transparent bg-clip-text bg-text-gradient-dark">
-          {title}
-        </h2>
-        <h4 className="pb-8 text-3xl md:text-3xl lg:text-5xl xl:text-6xl font-semibold text-clip text-transparent bg-clip-text bg-text-gradient-dark">
+      <div className="w-full md:w-8/12 mb-6 md:mr-12 lg:mr-28 md:mb-0">
+        <h1 className="pb-8 text-4xl xl:text-[56px] font-semibold text-clip text-transparent bg-clip-text bg-text-gradient-dark text-center md:text-left">
           {subtitle}
-        </h4>
+        </h1>
         <div className="relative w-[300px] my-2 mx-auto md:mx-0">
           <Image src='/CircleSmall.svg' alt="circle-small" width={100} height={100} className="w-[300px]"/>
           <div className="absolute top-0 left-0 w-full h-full flex justify-center items-center ">
             <Image src='/profile.jpeg' alt="perfil-matias" width={250} height={250} className="rounded-full"/>
           </div>
         </div>
-        <p className="text-merli-white text-base md:text-xl lg:text-2xl">
+        <p className="text-merli-white text-base md:text-xl lg:text-2xl text-center md:text-left">
           {description}
         </p>
-        <div className="flex gap-4 items-center py-4">
+        <div className="flex justify-center md:justify-start gap-4 items-center py-4">
           <Link href="https://www.linkedin.com/in/matias-leandro-flores/" target="__blank">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" className="w-12 h-12 fill-white">
               <path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/>
@@ -50,7 +47,7 @@ const Intro = ({title, subtitle, description}: Props) => {
           </Link>
         </div>
       </div>
-      <Image src={lang === "en" ? '/CircleGroup2.svg' :'/CircleGroup.svg'} alt="circle-qualities" width={100} height={100} className="w-full md:w-5/12"/>
+      <Image src={lang === "en" ? '/CircleGroup2.svg' :'/CircleGroup.svg'} alt="circle-qualities" width={100} height={100} className="w-full hidden md:block md:w-5/12"/>
     </div>
   )
 }

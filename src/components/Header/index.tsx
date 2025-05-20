@@ -4,7 +4,6 @@ import { ButtonVariation } from '@/datamodels/models'
 import Button from '../Button'
 import { useRouter } from '../../navigation';
 import { useEffect } from 'react';
-import Image from 'next/image';
 
 type Props = {
 	btnLegendTranslate: string;
@@ -32,7 +31,7 @@ const Header = ({
 
   return (
     <header className='flex items-center justify-between px-8 md:px-14 py-2'>
-      <p className='text-4xl text-white'>{textLogo}</p>
+      <p className='text-3xl font-semibold text-clip text-transparent bg-clip-text bg-text-gradient-dark'>{textLogo}</p>
       <div className='button-container hidden md:flex'>
         <Button clickHandler={handleChangeLanguage} label={btnLegendTranslate} variant={ButtonVariation.outline} className='mr-2'/> 
         <Button href={'/#contacto'} label={btnLegendContact} variant={ButtonVariation.outline} />

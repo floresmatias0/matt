@@ -93,7 +93,9 @@
       }
     },
     "footer": {
-      "copyright": "© 2024 matt portfolio – Todos los derechos reservados"
+      "copyright": "Matias Flores - Full Stack Developer",
+      "design": "Diseño y desarrollo por Matias Flores",
+      "thanks": "Gracias por visitar mi portafolio"
     }
   }
 }

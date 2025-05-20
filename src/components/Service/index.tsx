@@ -23,7 +23,7 @@ const Service : React.FC<Service> = ({number, title, description, image, orienta
         <h3>{title}</h3>
       </div>
       <div className={`w-full flex items-center justify-between mb-6 gap-8 text-2xl md:text-5xl flex-col-reverse md:flex-row md:group-even:flex-row-reverse`}>
-        <div className={`w-full px-4 md:w-3/5 md:px-0 flex justify-center md:${orientation === 1 ? 'justify-end' : 'justify-start'} items-center`}>
+        <div className={`w-full px-4 md:w-3/5 md:px-0 flex justify-center ${orientation === 1 ? 'md:justify-end' : 'md:justify-start'} items-center`}>
           <div className="relative w-full h-[200px] md:w-[360px] rounded overflow-hidden shadow-2xl">
             <a href={link} target="_blank" rel="noreferrer" className="w-full h-full">
               <Image src={image} alt={title} width={100} height={100} className="m-auto w-full h-full object-cover" quality={100} unoptimized={true}/>
