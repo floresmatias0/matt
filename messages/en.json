@@ -14,7 +14,7 @@
       "section_1": {
         "title": "Matias Flores",
         "subtitle": "Full stack web developer",
-        "description": "Welcome to my website! I am a Full Stack Web Developer, I specialized in web and mobile development. My experience includes several projects for different countries in Latin America and Europe in which I played roles in both the backend and frontend."
+        "description": "Welcome to my website! I'm a Full Stack Web Developer, specializing in web and mobile application development. I have experience working on various projects in Latin America and Europe, where I worked on both the frontend and backend, providing efficient solutions tailored to each need."
       },
       "section_2": {
         "title": "Why work with me?",
@@ -31,19 +31,19 @@
         "hover": "Visit"
       },
       "01": {
-        "title": "radiomitre",
+        "title": "Radio Mitre",
         "description": "In this project, I played a key role in developing the frontend of a web platform, using advanced technologies to ensure an optimal user experience. I mainly worked on the client layer using React and Next.js, with a combination of styling tools like Tailwind CSS and SCSS."
       },
       "02": {
-        "title": "stockshipping",
-        "description": "In this project I specifically collaborated in the development of the administration panel of a platform to sell products. My main responsibility was to work on the structure and functionalities of the administration panel, using Laravel and PHP as main technologies, with a MySQL database."
+        "title": "The brotherockers",
+        "description": "A complete website redesign was completed, using WordPress as the CMS and Divibuilder as the page builder. Significant improvements were implemented in loading speed and user experience, resulting in a noticeable increase in website traffic and engagement."
       },
       "03": {
-        "title": "cotizador",
-        "description": "The project consisted of the development of a curtain estimator, a simple but effective tool to calculate the final price of personalized curtains. The quoter was built using Vite, a rapid development environment for web applications, and styled with Tailwind CSS to ensure a clean and attractive user interface."
+        "title": "Mindlab",
+        "description": "A presentation landing page was created for a software development company using Next.js and Tailwind CSS. Animations and transitions were implemented to enhance the user experience."
       },
       "04": {
-        "title": "imperiosanto",
+        "title": "Imperiosanto",
         "description": "I actively participated in the comprehensive development of an online clothing store, addressing both the backend and frontend of the application. We use modern technologies to ensure optimal performance and an exceptional user experience."
       }
     },

@@ -14,7 +14,7 @@
       "section_1": {
         "title": "Matias Flores",
         "subtitle": "Desarrollador web full stack",
-        "description": "¡Bienvenido a mi sitio web! Soy Desarrollador Web Full Stack, me especialicé en el desarrollo web y moviles. Mi experiencia incluye varios proyectos para diferentes paises de latinoamerica y europa en los cuales desempeñé roles tanto en el backend como en el frontend."
+        "description": "¡Bienvenido a mi sitio web! Soy Desarrollador Web Full Stack, especializado en el desarrollo de aplicaciones web y móviles. Cuento con experiencia en diversos proyectos realizados para países de Latinoamérica y Europa, donde he trabajado tanto en el frontend como en el backend, aportando soluciones eficientes y adaptadas a cada necesidad."
       },
       "section_2": {
         "title": "¿Por qué trabajar conmigo?",
@@ -31,19 +31,19 @@
         "hover": "Visitar"
       },
       "01": {
-        "title": "radiomitre",
+        "title": "Radio Mitre",
         "description": "En este proyecto, desempeñé un papel fundamental en el desarrollo del frontend de una plataforma web, empleando tecnologías avanzadas para garantizar una experiencia de usuario óptima. Trabajé principalmente en la capa del cliente utilizando React y Next.js, con una combinación de herramientas de estilización como Tailwind CSS y SCSS."
       },
       "02": {
-        "title": "stockshipping",
-        "description": "En este proyecto colaboré específicamente en el desarrollo del panel de administración de una plataforma para realizar venta de productos. Mi responsabilidad principal fue trabajar en la estructura y funcionalidades del panel de administración, utilizando Laravel y PHP como tecnologías principales, con una base de datos MySQL."
+        "title": "The brotherockers",
+        "description": "Se realizo un rediseño completo de la web, utilizando wordpress como CMS y Divibuilder como constructor de páginas. Se implementaron mejoras significativas en la velocidad de carga y la experiencia del usuario, lo que resultó en un aumento notable en el tráfico y la interacción con el sitio web."
       },
       "03": {
-        "title": "cotizador",
-        "description": "El proyecto consistió en el desarrollo de un cotizador de cortinas, una herramienta simple pero efectiva para calcular el precio final de cortinas personalizadas. El cotizador se creó utilizando Vite, un entorno de desarrollo rápido para aplicaciones web, y se estilizó con Tailwind CSS para garantizar una interfaz de usuario limpia y atractiva."
+        "title": "Mindlab",
+        "description": "Se creo una landing de presentación para una empresa de desarrollo de software, utilizando Next.js y Tailwind CSS. Se implementaron animaciones y transiciones para mejorar la experiencia del usuario."
       },
       "04": {
-        "title": "imperiosanto",
+        "title": "Imperiosanto",
         "description": "Participé activamente en el desarrollo integral de una tienda de ropa en línea, abordando tanto el backend como el frontend de la aplicación. Utilizamos tecnologías modernas para garantizar un rendimiento óptimo y una experiencia de usuario excepcional."
       }
     },

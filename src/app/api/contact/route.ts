@@ -43,18 +43,16 @@ export async function POST(req: Request) {
       `,
     };
 
-    console.log({user: process.env.GMAIL_EMAIL_ADDRESS})
-
     let transporter = nodemailer.createTransport({
       service: 'gmail',
       auth: {
         user: process.env.GMAIL_EMAIL_ADDRESS,
         pass: process.env.GMAIL_APP_PASSWORD,
       },
-      //only localhost
-      // tls: {
-      //   rejectUnauthorized: false
-      // }
+      // only localhost
+      tls: {
+        rejectUnauthorized: false
+      }
     })
 
     let response = {

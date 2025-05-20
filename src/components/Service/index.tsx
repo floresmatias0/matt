@@ -23,10 +23,10 @@ const Service : React.FC<Service> = ({number, title, description, image, orienta
         <h3>{title}</h3>
       </div>
       <div className={`w-full flex items-center justify-between mb-6 gap-8 text-2xl md:text-5xl flex-col-reverse md:flex-row md:group-even:flex-row-reverse`}>
-        <div className={`w-full px-4 md:w-3/5 md:px-0 flex ${orientation === 1 ? 'justify-end' : 'justify-start'} items-center`}>
-          <div className="relative w-[250px] h-[250px] md:w-[300px] md:h-[300px] rounded-full overflow-hidden shadow-2xl">
+        <div className={`w-full px-4 md:w-3/5 md:px-0 flex justify-center md:${orientation === 1 ? 'justify-end' : 'justify-start'} items-center`}>
+          <div className="relative w-full h-[200px] md:w-[360px] rounded overflow-hidden shadow-2xl">
             <a href={link} target="_blank" rel="noreferrer" className="w-full h-full">
-              <Image src={image} alt={title} width={300} height={300} className="m-auto w-full h-full object-cover"/>
+              <Image src={image} alt={title} width={100} height={100} className="m-auto w-full h-full object-cover" quality={100} unoptimized={true}/>
               <div className="absolute top-0 left-0 w-full h-full flex justify-center items-center opacity-0 hover:opacity-100 bg-black-transparent transition-opacity duration-300">
                 <p className="text-white text-xl">{legendPicture}</p>
               </div>

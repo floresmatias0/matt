@@ -60,32 +60,32 @@ export const processes : Process[] = [
 export const services : Service[] = [
   {
     number: '01',
-    title: 'cotizador',
-    description: 'Contamos con un equipo experimentado en la gestión de proyectos clásicos y ágiles, certificados en PMP y Scrum, no tenemos barreras para gestionar tus proyectos, actualmente colaboramos y sumamos valor en varios países de LATAM.',
+    title: 'Radiomitre',
+    description: '',
     image: '/radiomitre.png',
     orientation: Orientation.right,
     link: 'https://radiomitre.cienradios.com/'
   },
   {
     number: '02',
-    title: 'power bi',
-    description: 'Actualmente tenemos un equipo dedicado a ayudar empresas a tomar decisiones a través de tableros de power BI, nos conectamos a tus bases de datos y te ayudamos a interpretar tus KPIs de manera eficiente y con una interfaz super sencilla.',
-    image: '/stockshipping.png',
+    title: 'The brotherockers',
+    description: '',
+    image: '/tbr.png',
     orientation: Orientation.left,
-    link: 'https://stockshipping.com/'
+    link: 'https://brotherockers.com/'
   },
   {
     number: '03',
-    title: 'diseño de UX/UI',
-    description: 'Nuestro equipo cuenta con expertos en interfaz y experiencia de usuario que te van a ayudar a evolucionar tus productos, tenemos una visión moderna y fresca de los estándares mundiales para que cuentes con soluciones de vanguardia.',
-    image: '/cotizador.png',
+    title: 'Mindlab',
+    description: '',
+    image: '/mindlab.png',
     orientation: Orientation.right,
-    link: 'https://cotizador-online.vercel.app/'
+    link: 'https://mind-lab.ai/'
   },
   {
     number: '04',
-    title: 'imperiosanto',
-    description: 'Contamos con una factory de desarrollo que es capaz de hacer realmente lo que necesites en tu empresa, hemos desarrollado una amplia variedad de productos personalizados, desde extensiones en tu navegador web que disparan acciones, hasta complejos sitios integrados con APIs.',
+    title: 'Imperiosanto',
+    description: '',
     image: '/imperiosanto.png',
     orientation: Orientation.left,
     link: 'https://imperiosanto.com/'
