@@ -59,4 +59,5 @@ export const STACK = {
   backend: ["Node.js", "APIs REST", "WebSockets", "PostgreSQL", "Prisma", "BullMQ"],
   cloud: ["Lambda", "Amplify", "S3", "VPC"],
   automation: ["Make", "WhatsApp", "Mercado Pago", "Kajabi", "HubSpot"],
+  ai: ["Codex", "Claude", "Gemini"],
 } as const;

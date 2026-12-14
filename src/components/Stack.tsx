@@ -15,7 +15,12 @@ export default function Stack() {
             <dd className="mt-3">
               <ul className="space-y-1.5 text-paper/80">
                 {items.map((item) => (
-                  <li key={item}>{item}</li>
+                  <li key={item}>
+                    {item}
+                    {t.has(`notes.${item}`) && (
+                      <span className="block text-sm text-muted">{t(`notes.${item}`)}</span>
+                    )}
+                  </li>
                 ))}
               </ul>
             </dd>

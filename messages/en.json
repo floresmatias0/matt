@@ -127,7 +127,13 @@
       "mobile": "Mobile",
       "backend": "Backend",
       "cloud": "Cloud (AWS)",
-      "automation": "Integrations and automation"
+      "automation": "Integrations and automation",
+      "ai": "Artificial intelligence"
+    },
+    "notes": {
+      "Codex": "Day-to-day development at work",
+      "Claude": "Personal projects",
+      "Gemini": "Research and image and video generation"
     }
   },
   "contact": {
