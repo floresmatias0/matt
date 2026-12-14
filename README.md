@@ -1,6 +1,6 @@
 # Matías Flores · Portfolio
 
-Sitio personal en [mattdev.online](https://mfloresdev.site), en español e inglés.
+Sitio personal en [mfloresdev.site](https://mfloresdev.site), en español e inglés.
 
 ## Stack
 
@@ -27,6 +27,7 @@ Abrí <http://localhost:3000>. La raíz redirige a `/en` o `/es` según el idiom
 | `GMAIL_EMAIL_ADDRESS` | Cuenta de Gmail que envía los mensajes del formulario |
 | `GMAIL_APP_PASSWORD` | [Contraseña de aplicación](https://myaccount.google.com/apppasswords) de esa cuenta |
 | `CONTACT_TO_EMAIL` | Casilla que recibe los mensajes (si falta, usa `GMAIL_EMAIL_ADDRESS`) |
+| `NEXT_PUBLIC_SITE_URL` | Opcional. Dominio público, usado en la imagen para redes, canonical y sitemap (por defecto `https://mfloresdev.site`) |
 
 ## Dónde editar el contenido
 

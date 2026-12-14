@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { SITE_URL } from "@/lib/content";
+import { SITE_URL, SOCIAL } from "@/lib/content";
 import "./globals.css";
 
 // IBM Plex (SIL Open Font License), incluida en el proyecto para no depender de Google Fonts
@@ -84,9 +84,29 @@ export default async function LocaleLayout({ children, params }: Props) {
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
 
+  const t = await getTranslations({ locale, namespace: "meta" });
+  const role = await getTranslations({ locale, namespace: "hero" });
+
+  // Datos estructurados para que Google entienda quién es la persona del sitio
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: "Matías Flores",
+    url: `${SITE_URL}/${locale}`,
+    image: `${SITE_URL}/profile.webp`,
+    jobTitle: role("role"),
+    description: t("description"),
+    sameAs: [SOCIAL.linkedin, SOCIAL.github],
+    knowsAbout: ["React", "Next.js", "React Native", "TypeScript", "Node.js", "AWS"],
+  };
+
   return (
     <html lang={locale} className={`${plex.variable} ${plexCondensed.variable}`}>
       <body className="min-h-dvh">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+        />
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
       </body>
     </html>

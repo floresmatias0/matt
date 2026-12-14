@@ -1,6 +1,7 @@
 // Datos estructurales del sitio. Los textos viven en /messages/{es,en}.json
 
-export const SITE_URL = "https://mattdev.online";
+// Dominio público del sitio. Se puede sobreescribir con NEXT_PUBLIC_SITE_URL (sin barra final).
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://mfloresdev.site").replace(/\/$/, "");
 
 export const SOCIAL = {
   linkedin: "https://www.linkedin.com/in/matias-leandro-flores/",
