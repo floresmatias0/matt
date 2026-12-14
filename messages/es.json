@@ -1,101 +1,160 @@
 {
-  "Index": {
-    "components": {
-      "switch": {
-        "title": "Desliza para ver en ingles"
-      }
+  "meta": {
+    "title": "Matías Flores | Full Stack Developer y AWS",
+    "description": "Desarrollador full stack especializado en React, Next.js, React Native e infraestructura en AWS. Más de cuatro años de experiencia en productos digitales.",
+    "ogAlt": "Matías Flores, desarrollador full stack y cloud"
+  },
+  "nav": {
+    "label": "Secciones",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "stack": "Stack",
+    "contact": "Contacto",
+    "switchLabel": "English",
+    "switchAria": "Ver el sitio en inglés",
+    "skip": "Ir al contenido"
+  },
+  "hero": {
+    "name": "Matías Flores",
+    "role": "Full Stack Developer | Cloud AWS",
+    "headline": "Productos web y mobile, de la interfaz a la infraestructura.",
+    "intro": "Desarrollador full stack con más de cuatro años de experiencia en Radio Mitre, donde soy responsable de la infraestructura en AWS de los proyectos digitales de la compañía y desarrollo interfaces con React y Next.js. En paralelo, llevo adelante proyectos de desarrollo mobile con React Native y soluciones a medida para empresas.",
+    "ctaProjects": "Ver proyectos",
+    "ctaContact": "Contacto",
+    "photoAlt": "Foto de Matías Flores",
+    "mapTitle": "Diagrama de un proyecto típico",
+    "mapCaption": "Arquitectura de referencia de los proyectos en los que trabajo, desde la interfaz hasta la nube.",
+    "nodes": {
+      "web": "Web",
+      "app": "App",
+      "api": "API",
+      "sockets": "WebSockets",
+      "lambda": "Lambda",
+      "amplify": "Amplify",
+      "s3": "S3",
+      "vpc": "VPC",
+      "make": "Make"
     },
-    "header": {
-      "btn_translate": "English",
-      "btn_contact": "Contacto",
-      "text_logo": "Portafolio"
-    },
-    "intro": {
-      "section_1": {
-        "title": "Matias Flores",
-        "subtitle": "Desarrollador web full stack",
-        "description": "¡Bienvenido a mi sitio web! Soy Desarrollador Web Full Stack, especializado en el desarrollo de aplicaciones web y móviles. Cuento con experiencia en diversos proyectos realizados para países de Latinoamérica y Europa, donde he trabajado tanto en el frontend como en el backend, aportando soluciones eficientes y adaptadas a cada necesidad."
-      },
-      "section_2": {
-        "title": "¿Por qué trabajar conmigo?",
-        "description": "Como profesional comprometido y apasionado del desarrollo web, ofrezco una combinación única de habilidades técnicas, creatividad y colaboración. Mi enfoque no solo se centra en la construcción de productos digitales sólidos, sino también en la creación de un entorno de trabajo positivo y productivo para alcanzar objetivos comunes."
-      },
-      "section_3": {
-        "title": "¿Qué sigue?",
-        "description": "Estoy comprometido con el aprendizaje continuo y siempre estoy buscando expandir mis habilidades en el campo del desarrollo web. Mi objetivo es seguir creciendo profesionalmente y aportar soluciones innovadoras a proyectos desafiantes. ¡Gracias por visitar mi sitio web! Si estás interesado en colaborar o simplemente quieres conversar sobre desarrollo web, ¡no dudes en contactarme!"
-      }
-    },
-    "services": {
-      "title": "Mis trabajos destacados",
-      "picture": {
-        "hover": "Visitar"
-      },
-      "01": {
-        "title": "Radio Mitre",
-        "description": "En este proyecto, desempeñé un papel fundamental en el desarrollo del frontend de una plataforma web, empleando tecnologías avanzadas para garantizar una experiencia de usuario óptima. Trabajé principalmente en la capa del cliente utilizando React y Next.js, con una combinación de herramientas de estilización como Tailwind CSS y SCSS."
-      },
-      "02": {
-        "title": "The brotherockers",
-        "description": "Se realizo un rediseño completo de la web, utilizando wordpress como CMS y Divibuilder como constructor de páginas. Se implementaron mejoras significativas en la velocidad de carga y la experiencia del usuario, lo que resultó en un aumento notable en el tráfico y la interacción con el sitio web."
-      },
-      "03": {
-        "title": "Mindlab",
-        "description": "Se creo una landing de presentación para una empresa de desarrollo de software, utilizando Next.js y Tailwind CSS. Se implementaron animaciones y transiciones para mejorar la experiencia del usuario."
-      },
-      "04": {
-        "title": "Imperiosanto",
-        "description": "Participé activamente en el desarrollo integral de una tienda de ropa en línea, abordando tanto el backend como el frontend de la aplicación. Utilizamos tecnologías modernas para garantizar un rendimiento óptimo y una experiencia de usuario excepcional."
-      }
-    },
-    "process": {
-      "01": {
-        "title": "01. Proactividad",
-        "description": "Anticipo y abordo los desafíos con iniciativa, encontrando soluciones eficaces de manera proactiva para garantizar el éxito del proyecto."
-      },
-      "02": {
-        "title": "02. Adaptabilidad",
-        "description": "Me ajusto rápidamente a los cambios y nuevas situaciones, manteniendo un enfoque flexible y eficiente en entornos dinámicos."
-      },
-      "03": {
-        "title": "03. Diseño Centrado en el usuario",
-        "description": "Mi enfoque en el desarrollo web no solo se trata de funcionalidad, sino también de crear experiencias de usuario intuitivas y atractivas."
-      },
-      "04": {
-        "title": "04. Trabajo en Equipo",
-        "description": "Disfruto colaborando en equipos multidisciplinarios, fomentando una comunicación abierta y contribuyendo positivamente al logro de metas comunes."
-      },
-      "05": {
-        "title": "05. Cooperación",
-        "description": "Soy un creyente ferviente en la cooperación y el intercambio de ideas, valorando la diversidad de perspectivas para alcanzar resultados excepcionales."
-      },
-      "06": {
-        "title": "06. Organización",
-        "description": "Mi enfoque meticuloso y organizado me permite gestionar eficientemente el tiempo y los recursos para cumplir con los plazos y objetivos del proyecto."
-      }
-    },
-    "contact": {
-      "form": {
-        "name": "Nombre completo",
-        "email": "Email",
-        "msg": "Mensaje",
-        "errors": {
-          "success": "Gracias por contactarte! Pronto nos estaremos comunicando 🤩",
-          "error": "Mmmm esto no es bueno, tuvimos un error y no pudimos enviar el contacto 😔",
-          "pending": "Estamos tramitando el contacto ... por favor, aguarda en línea 😇"
-        },
-        "button": {
-          "sending": "Enviando...",
-          "send": "Enviar"
-        }
-      },
-      "whatsapp": {
-        "prefix": "Ó escríbeme por"
-      }
-    },
-    "footer": {
-      "copyright": "Matias Flores - Full Stack Developer",
-      "design": "Diseño y desarrollo por Matias Flores",
-      "thanks": "Gracias por visitar mi portafolio"
+    "layers": {
+      "client": "Interfaz",
+      "services": "Servicios",
+      "cloud": "AWS",
+      "ops": "Automatización"
     }
+  },
+  "experience": {
+    "title": "Experiencia",
+    "intro": "Trayectoria profesional y principales responsabilidades.",
+    "earlier": "Previamente: desarrollador full stack freelance en Travtion, asistente de mentor en Alkemy y formación como desarrollador full stack en Henry.",
+    "items": {
+      "radiomitre": {
+        "company": "Radio Mitre",
+        "role": "Full Stack Developer y responsable de infraestructura cloud",
+        "period": "2022 – actualidad",
+        "points": [
+          "Gestión integral de la infraestructura en AWS de todos los proyectos digitales de la compañía.",
+          "Diseño, configuración y mantenimiento de servicios Lambda, WebSockets, Amplify, S3 y VPC de acuerdo con los requerimientos de cada producto.",
+          "Desarrollo de interfaces con React y Next.js. Incorporación como desarrollador frontend y posterior ampliación del rol hacia el desarrollo full stack y la infraestructura cloud."
+        ]
+      },
+      "freelance": {
+        "company": "Desarrollador independiente",
+        "role": "Desarrollo web, mobile y automatización de procesos",
+        "period": "En simultáneo con Radio Mitre",
+        "points": [
+          "Merlina Hub: desarrollo full stack de una plataforma de gestión académica y cobranzas para una institución con más de 1000 alumnos activos. Integraciones con Kajabi, Mercado Pago, Mobbex, Contabilium y HubSpot, procesamiento en segundo plano con BullMQ, envío de facturas por WhatsApp y automatizaciones en Make.",
+          "Nicross: diseño y desarrollo del sitio web de un gimnasio en Claypole, desplegado en AWS Amplify, con suscripciones vía Mercado Pago, tienda online y panel de administración en desarrollo.",
+          "Proppear: aplicación inmobiliaria desarrollada en React Native, con participación en frontend, backend e infraestructura. Lanzamiento previsto para 2027.",
+          "Uniciti (México): desarrollo del frontend mobile en React Native durante seis meses, en la etapa previa al lanzamiento."
+        ]
+      }
+    }
+  },
+  "projects": {
+    "title": "Proyectos",
+    "intro": "Proyectos seleccionados.",
+    "visit": "Visitar sitio",
+    "visitAria": "Visitar {name} (se abre en una pestaña nueva)",
+    "inProgress": "En desarrollo",
+    "private": "Herramienta interna",
+    "othersTitle": "Otros sitios",
+    "items": {
+      "merlina": {
+        "name": "Merlina Hub",
+        "summary": "Plataforma de gestión para una academia online con más de 1000 alumnos activos. Centraliza alumnos, suscripciones y cobranzas; detecta bajas, pausas y morosidad; envía facturas y campañas por WhatsApp, y se integra con Kajabi, Mercado Pago, Mobbex, Contabilium y HubSpot. Incluye un módulo de campañas por WhatsApp disponible como producto con planes de suscripción.",
+        "role": "Desarrollo full stack, integraciones y automatización"
+      },
+      "nicross": {
+        "name": "Nicross",
+        "summary": "Sitio web para un gimnasio de entrenamiento personalizado en Claypole, Buenos Aires, con planes y precios por período, SEO local y datos estructurados. Las próximas etapas incorporan suscripciones con débito automático de Mercado Pago, tienda con retiro en el gimnasio y panel de administración.",
+        "role": "Diseño y desarrollo full stack"
+      },
+      "merliteam": {
+        "name": "MerliTeam",
+        "summary": "Sitio institucional bilingüe de una software factory argentina, con páginas por servicio, casos de éxito, blog administrable (autenticación, base de datos y gestión de imágenes en Cloudinary) y formulario de contacto. Despliegue continuo a un VPS con GitHub Actions y PM2.",
+        "role": "Desarrollo full stack y despliegue continuo"
+      },
+      "proppear": {
+        "name": "Proppear",
+        "summary": "Aplicación mobile que centraliza la búsqueda de alquileres, el pago de cuotas y la comunicación con propietarios. Lanzamiento previsto para 2027.",
+        "role": "Frontend, backend e infraestructura"
+      },
+      "radiomitre": {
+        "name": "Radio Mitre",
+        "summary": "Portal de noticias y transmisión en vivo de una de las radios más escuchadas de Argentina. Desarrollo frontend e infraestructura en AWS.",
+        "role": "Frontend e infraestructura"
+      },
+      "uniciti": {
+        "name": "Uniciti",
+        "summary": "Aplicación de comunidad, seguridad y comercio local para barrios y edificios en México.",
+        "role": "Frontend mobile"
+      },
+      "mindlab": {
+        "name": "Mindlab",
+        "summary": "Landing page para una empresa de inteligencia artificial conversacional."
+      },
+      "brotherockers": {
+        "name": "The Brotherockers",
+        "summary": "Rediseño integral en WordPress con optimización de la velocidad de carga."
+      }
+    }
+  },
+  "stack": {
+    "title": "Stack",
+    "intro": "Tecnologías y herramientas por área.",
+    "groups": {
+      "frontend": "Frontend",
+      "mobile": "Mobile",
+      "backend": "Backend",
+      "cloud": "Cloud (AWS)",
+      "automation": "Integraciones y automatización"
+    }
+  },
+  "contact": {
+    "title": "Contacto",
+    "intro": "Para propuestas laborales, proyectos o colaboraciones, puede enviarme un mensaje a través del formulario. Responderé a la brevedad.",
+    "alt": "También disponible en",
+    "form": {
+      "name": "Nombre",
+      "email": "Email",
+      "subject": "Asunto",
+      "message": "Mensaje",
+      "send": "Enviar mensaje",
+      "sending": "Enviando…",
+      "success": "Mensaje enviado. Responderé a la brevedad.",
+      "error": "No fue posible enviar el mensaje. Intente nuevamente en unos minutos o comuníquese por WhatsApp.",
+      "rateLimited": "Se enviaron varios mensajes en poco tiempo. Intente nuevamente en unos minutos.",
+      "invalid": "Revise los campos marcados.",
+      "errors": {
+        "name": "Ingrese su nombre.",
+        "email": "Ingrese un email válido, por ejemplo nombre@empresa.com.",
+        "subject": "Ingrese un asunto.",
+        "message": "El mensaje debe tener al menos 10 caracteres."
+      }
+    }
+  },
+  "footer": {
+    "rights": "© {year} Matías Flores",
+    "made": "Desarrollado con Next.js y TypeScript."
   }
 }

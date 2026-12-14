@@ -1,95 +1,94 @@
-import './globals.css'
-import type { Metadata } from 'next'
-import { Roboto } from 'next/font/google'
-import { notFound } from 'next/navigation';
+import type { Metadata, Viewport } from "next";
+import localFont from "next/font/local";
+import { notFound } from "next/navigation";
+import { NextIntlClientProvider, hasLocale } from "next-intl";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { routing } from "@/i18n/routing";
+import { SITE_URL } from "@/lib/content";
+import "./globals.css";
 
-const locales = ['en', 'es'];
+// IBM Plex (SIL Open Font License), incluida en el proyecto para no depender de Google Fonts
+const plex = localFont({
+  src: [
+    { path: "../../fonts/ibm-plex-sans-latin-400-normal.woff2", weight: "400" },
+    { path: "../../fonts/ibm-plex-sans-latin-500-normal.woff2", weight: "500" },
+    { path: "../../fonts/ibm-plex-sans-latin-600-normal.woff2", weight: "600" },
+  ],
+  variable: "--font-plex",
+  display: "swap",
+});
 
-const inter = Roboto({ weight: '500', subsets: ['cyrillic'] })
+const plexCondensed = localFont({
+  src: [
+    { path: "../../fonts/ibm-plex-sans-condensed-latin-500-normal.woff2", weight: "500" },
+    { path: "../../fonts/ibm-plex-sans-condensed-latin-600-normal.woff2", weight: "600" },
+    { path: "../../fonts/ibm-plex-sans-condensed-latin-700-normal.woff2", weight: "700" },
+  ],
+  variable: "--font-plex-condensed",
+  display: "swap",
+});
 
-const siteBaseUrl = 'https://mattdev.online'
-
-export function generateMetadata({ params }: { params: { locale: string } }): Metadata {
-  const { locale } = params
-
-  if (!locales.includes(locale)) notFound()
-
-  const isES = locale === 'es'
-
-  return {
-    title: 'Matias Leandro Flores | Frontend Developer',
-    description: isES
-      ? 'Portfolio de Matias Leandro Flores, desarrollador frontend con más de 3 años de experiencia en React, Next.js, React Native y tecnologías modernas.'
-      : 'Portfolio of Matias Leandro Flores, frontend developer with over 3 years of experience in React, Next.js, React Native and modern technologies.',
-    keywords: [
-      'Matias Leandro Flores',
-      'frontend developer',
-      'React',
-      'Next.js',
-      'React Native',
-      'Node.js',
-      'Tailwind',
-      'freelancer',
-      'portfolio',
-    ],
-    metadataBase: new URL(siteBaseUrl),
-    openGraph: {
-      title: 'Matias Leandro Flores | Frontend Developer',
-      description: isES
-        ? 'Explora el portfolio de Matias Leandro Flores, desarrollador frontend con experiencia en React, Next.js, React Native y backend en Node.js.'
-        : 'Explore the portfolio of Matias Leandro Flores, a frontend developer experienced in React, Next.js, React Native, and backend with Node.js.',
-      url: siteBaseUrl + '/' + locale,
-      siteName: 'MattDev Portfolio',
-      images: [
-        {
-          url: `${siteBaseUrl}/preview.png`,
-          width: 1200,
-          height: 630,
-          alt: isES
-            ? 'Captura del portfolio de Matias Leandro Flores'
-            : 'Preview of Matias Leandro Flores portfolio',
-        },
-      ],
-      locale: isES ? 'es_ES' : 'en_US',
-      type: 'website',
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: 'Matias Leandro Flores | Frontend Developer',
-      description: isES
-        ? 'Descubrí proyectos desarrollados por Matias Leandro Flores en React, Next.js y más. Portfolio profesional de un frontend developer.'
-        : 'Discover projects by Matias Leandro Flores built with React, Next.js and more. Professional frontend developer portfolio.',
-      images: [`${siteBaseUrl}/preview-tw.png`],
-    },
-    themeColor: '#0f172a',
-  }
-}
-
-type LocaleLayoutProps = {
+type Props = {
   children: React.ReactNode;
-  params: {
-    locale: string;
-  };
+  params: Promise<{ locale: string }>;
 };
 
-export default function LocaleLayout({ children, params: { locale } }: LocaleLayoutProps) {
-  if (!locales.includes(locale as any)) notFound();
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
+export const viewport: Viewport = {
+  themeColor: "#0f1d2e",
+};
+
+export async function generateMetadata({ params }: Omit<Props, "children">): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "meta" });
+
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: t("title"),
+    description: t("description"),
+    keywords: [
+      "Matías Flores",
+      "full stack developer",
+      "AWS",
+      "React",
+      "Next.js",
+      "React Native",
+      "Node.js",
+      "portfolio",
+    ],
+    alternates: {
+      canonical: `/${locale}`,
+      languages: { es: "/es", en: "/en", "x-default": "/" },
+    },
+    openGraph: {
+      title: t("title"),
+      description: t("description"),
+      url: `/${locale}`,
+      siteName: "Matías Flores",
+      locale: locale === "es" ? "es_AR" : "en_US",
+      type: "website",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: t("title"),
+      description: t("description"),
+    },
+  };
+}
+
+export default async function LocaleLayout({ children, params }: Props) {
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
+  setRequestLocale(locale);
 
   return (
-    <html lang={locale}>
-      <head>
-      <link
-        rel="icon"
-        href="favicon.png"
-        type="image/png"
-        sizes="34x34"
-      />
-      {/* Hreflang SEO tags */}
-      <link rel="alternate" href="https://mattdev.online/es" hrefLang="es" />
-      <link rel="alternate" href="https://mattdev.online/en" hrefLang="en" />
-      <link rel="alternate" href="https://mattdev.online" hrefLang="x-default" />
-      </head>
-      <body className={`${inter.className} text-merli-gray-light bg-gradient-radial`}>{children}</body>
+    <html lang={locale} className={`${plex.variable} ${plexCondensed.variable}`}>
+      <body className="min-h-dvh">
+        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+      </body>
     </html>
-  )
+  );
 }

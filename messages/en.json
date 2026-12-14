@@ -1,101 +1,160 @@
 {
-  "Index": {
-    "components": {
-      "switch": {
-        "title": "scroll to see in Spanish"
-      }
+  "meta": {
+    "title": "Matías Flores | Full Stack Developer and AWS",
+    "description": "Full stack developer specializing in React, Next.js, React Native and AWS infrastructure. Over four years of experience building digital products.",
+    "ogAlt": "Matías Flores, full stack and cloud developer"
+  },
+  "nav": {
+    "label": "Sections",
+    "experience": "Experience",
+    "projects": "Projects",
+    "stack": "Stack",
+    "contact": "Contact",
+    "switchLabel": "Español",
+    "switchAria": "View the site in Spanish",
+    "skip": "Skip to content"
+  },
+  "hero": {
+    "name": "Matías Flores",
+    "role": "Full Stack Developer | AWS Cloud",
+    "headline": "Web and mobile products, from interface to infrastructure.",
+    "intro": "Full stack developer with over four years of experience at Radio Mitre, where I am responsible for the AWS infrastructure behind the company's digital projects and build interfaces with React and Next.js. Alongside this role, I deliver mobile projects with React Native and custom solutions for businesses.",
+    "ctaProjects": "View projects",
+    "ctaContact": "Contact",
+    "photoAlt": "Photo of Matías Flores",
+    "mapTitle": "Diagram of a typical project",
+    "mapCaption": "Reference architecture of the projects I work on, from the interface to the cloud.",
+    "nodes": {
+      "web": "Web",
+      "app": "App",
+      "api": "API",
+      "sockets": "WebSockets",
+      "lambda": "Lambda",
+      "amplify": "Amplify",
+      "s3": "S3",
+      "vpc": "VPC",
+      "make": "Make"
     },
-    "header": {
-      "btn_translate": "Español",
-      "btn_contact": "Contact",
-      "text_logo": "Portfolio"
-    },
-    "intro": {
-      "section_1": {
-        "title": "Matias Flores",
-        "subtitle": "Full stack web developer",
-        "description": "Welcome to my website! I'm a Full Stack Web Developer, specializing in web and mobile application development. I have experience working on various projects in Latin America and Europe, where I worked on both the frontend and backend, providing efficient solutions tailored to each need."
-      },
-      "section_2": {
-        "title": "Why work with me?",
-        "description": "As a committed and passionate web development professional, I offer a unique combination of technical skills, creativity and collaboration. My approach is not only focused on building strong digital products, but also creating a positive and productive work environment to achieve common goals."
-      },
-      "section_3": {
-        "title": "Whats Next?",
-        "description": "I am committed to continuous learning and am always looking to expand my skills in the field of web development. My goal is to continue growing professionally and provide innovative solutions to challenging projects. Thank you for visiting my website! If you are interested in collaborating or just want to chat about web development, don't hesitate to contact me!"
-      }
-    },
-    "services": {
-      "title": "My featured works",
-      "picture": {
-        "hover": "Visit"
-      },
-      "01": {
-        "title": "Radio Mitre",
-        "description": "In this project, I played a key role in developing the frontend of a web platform, using advanced technologies to ensure an optimal user experience. I mainly worked on the client layer using React and Next.js, with a combination of styling tools like Tailwind CSS and SCSS."
-      },
-      "02": {
-        "title": "The brotherockers",
-        "description": "A complete website redesign was completed, using WordPress as the CMS and Divibuilder as the page builder. Significant improvements were implemented in loading speed and user experience, resulting in a noticeable increase in website traffic and engagement."
-      },
-      "03": {
-        "title": "Mindlab",
-        "description": "A presentation landing page was created for a software development company using Next.js and Tailwind CSS. Animations and transitions were implemented to enhance the user experience."
-      },
-      "04": {
-        "title": "Imperiosanto",
-        "description": "I actively participated in the comprehensive development of an online clothing store, addressing both the backend and frontend of the application. We use modern technologies to ensure optimal performance and an exceptional user experience."
-      }
-    },
-    "process": {
-      "01": {
-        "title": "01. Proactivity",
-        "description": "I anticipate and address challenges proactively, proactively finding effective solutions to ensure project success."
-      },
-      "02": {
-        "title": "02. Adaptability",
-        "description": "I adjust quickly to changes and new situations, maintaining a flexible and efficient approach in dynamic environments."
-      },
-      "03": {
-        "title": "03. User-centered design",
-        "description": "My approach in web development is not only about functionality, but also about creating intuitive and engaging user experiences."
-      },
-      "04": {
-        "title": "04. Teamwork",
-        "description": "I enjoy collaborating in multidisciplinary teams, encouraging open communication and contributing positively to the achievement of common goals."
-      },
-      "05": {
-        "title": "05. Cooperation",
-        "description": "I am a fervent believer in cooperation and the exchange of ideas, valuing diversity of perspectives to achieve exceptional results."
-      },
-      "06": {
-        "title": "06. Organization",
-        "description": "My meticulous and organized approach allows me to efficiently manage time and resources to meet project deadlines and objectives."
-      }
-    },
-    "contact": {
-      "form": {
-        "name": "Name",
-        "email": "Email",
-        "msg": "Message",
-        "errors": {
-          "success": "Thanks for reaching out! We will be communicating soon 🤩",
-          "error": "Hmm this is not good, we had an error and we couldn't send the contact 😔",
-          "pending": "We are processing contact... please wait online 😇"
-        },
-        "button": {
-          "sending": "Sending...",
-          "send": "Send"
-        }
-      },
-      "whatsapp": {
-        "prefix": "Or write me to by"
-      }
-    },
-    "footer": {
-      "copyright": "Matias Flores - Full Stack Developer",
-      "design": "Designed & built by Matias Flores",
-      "thanks": "Thank you for visiting my portfolio"
+    "layers": {
+      "client": "Interface",
+      "services": "Services",
+      "cloud": "AWS",
+      "ops": "Automation"
     }
+  },
+  "experience": {
+    "title": "Experience",
+    "intro": "Professional background and key responsibilities.",
+    "earlier": "Previously: freelance full stack developer at Travtion, mentor assistant at Alkemy, and full stack developer training at Henry.",
+    "items": {
+      "radiomitre": {
+        "company": "Radio Mitre",
+        "role": "Full Stack Developer and cloud infrastructure lead",
+        "period": "2022 – present",
+        "points": [
+          "End-to-end management of the AWS infrastructure for all the company's digital projects.",
+          "Design, configuration and maintenance of Lambda, WebSockets, Amplify, S3 and VPC services according to each product's requirements.",
+          "Interface development with React and Next.js. Joined as a frontend developer and later expanded the role into full stack development and cloud infrastructure."
+        ]
+      },
+      "freelance": {
+        "company": "Independent developer",
+        "role": "Web, mobile and process automation",
+        "period": "Concurrent with Radio Mitre",
+        "points": [
+          "Merlina Hub: full stack development of an academic and billing management platform for an institution with more than 1,000 active students. Integrations with Kajabi, Mercado Pago, Mobbex, Contabilium and HubSpot, background processing with BullMQ, WhatsApp invoice delivery and Make automations.",
+          "Nicross: design and development of a gym website in Claypole, deployed on AWS Amplify, with Mercado Pago subscriptions, an online shop and an admin panel in progress.",
+          "Proppear: real estate app built with React Native, contributing to frontend, backend and infrastructure. Launch planned for 2027.",
+          "Uniciti (Mexico): mobile frontend development with React Native for six months, during the pre-launch phase."
+        ]
+      }
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "intro": "Selected projects.",
+    "visit": "Visit site",
+    "visitAria": "Visit {name} (opens in a new tab)",
+    "inProgress": "In development",
+    "private": "Internal tool",
+    "othersTitle": "Other sites",
+    "items": {
+      "merlina": {
+        "name": "Merlina Hub",
+        "summary": "Management platform for an online academy with more than 1,000 active students. It centralizes students, subscriptions and billing; flags cancellations, pauses and late payments; sends invoices and campaigns over WhatsApp; and integrates with Kajabi, Mercado Pago, Mobbex, Contabilium and HubSpot. Its WhatsApp campaign module is also offered as a subscription product.",
+        "role": "Full stack development, integrations and automation"
+      },
+      "nicross": {
+        "name": "Nicross",
+        "summary": "Website for a personalized training gym in Claypole, Buenos Aires, with plans and period-based pricing, local SEO and structured data. Upcoming stages add subscriptions with Mercado Pago automatic debit, an in-store pickup shop and an admin panel.",
+        "role": "Design and full stack development"
+      },
+      "merliteam": {
+        "name": "MerliTeam",
+        "summary": "Bilingual corporate website for an Argentine software company, with dedicated service pages, case studies, a managed blog (authentication, database and Cloudinary image management) and a contact form. Continuous deployment to a VPS with GitHub Actions and PM2.",
+        "role": "Full stack development and continuous deployment"
+      },
+      "proppear": {
+        "name": "Proppear",
+        "summary": "Mobile app that centralizes rental search, rent payments and communication with landlords. Launch planned for 2027.",
+        "role": "Frontend, backend and infrastructure"
+      },
+      "radiomitre": {
+        "name": "Radio Mitre",
+        "summary": "News portal and live stream for one of Argentina's most listened-to radio stations. Frontend development and AWS infrastructure.",
+        "role": "Frontend and infrastructure"
+      },
+      "uniciti": {
+        "name": "Uniciti",
+        "summary": "Community, safety and local commerce app for neighborhoods and buildings in Mexico.",
+        "role": "Mobile frontend"
+      },
+      "mindlab": {
+        "name": "Mindlab",
+        "summary": "Landing page for a conversational AI company."
+      },
+      "brotherockers": {
+        "name": "The Brotherockers",
+        "summary": "Complete WordPress redesign with load speed optimization."
+      }
+    }
+  },
+  "stack": {
+    "title": "Stack",
+    "intro": "Technologies and tools by area.",
+    "groups": {
+      "frontend": "Frontend",
+      "mobile": "Mobile",
+      "backend": "Backend",
+      "cloud": "Cloud (AWS)",
+      "automation": "Integrations and automation"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "For job opportunities, projects or collaborations, please send a message through the form. I will reply shortly.",
+    "alt": "Also available on",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send message",
+      "sending": "Sending…",
+      "success": "Message sent. I will reply shortly.",
+      "error": "The message could not be sent. Please try again in a few minutes or reach out on WhatsApp.",
+      "rateLimited": "Several messages were sent in a short time. Please try again in a few minutes.",
+      "invalid": "Please review the highlighted fields.",
+      "errors": {
+        "name": "Please enter your name.",
+        "email": "Please enter a valid email, such as name@company.com.",
+        "subject": "Please enter a subject.",
+        "message": "The message must be at least 10 characters long."
+      }
+    }
+  },
+  "footer": {
+    "rights": "© {year} Matías Flores",
+    "made": "Built with Next.js and TypeScript."
   }
 }

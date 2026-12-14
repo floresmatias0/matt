@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Matías Flores · Portfolio
 
-## Getting Started
+Sitio personal en [mattdev.online](https://mfloresdev.site), en español e inglés.
 
-First, run the development server:
+## Stack
+
+- Next.js 16 (App Router) + React 19 + TypeScript
+- Tailwind CSS 4
+- next-intl 4 para los idiomas (`/es`, `/en`)
+- Server Action + Nodemailer + Zod para el formulario de contacto
+- IBM Plex Sans incluida en el proyecto (`src/fonts`), sin depender de Google Fonts
+
+## Desarrollo
 
 ```bash
+npm install
+cp .env.example .env.local   # completar las variables
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abrí <http://localhost:3000>. La raíz redirige a `/en` o `/es` según el idioma del navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Variables de entorno
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+| Variable | Para qué sirve |
+|---|---|
+| `GMAIL_EMAIL_ADDRESS` | Cuenta de Gmail que envía los mensajes del formulario |
+| `GMAIL_APP_PASSWORD` | [Contraseña de aplicación](https://myaccount.google.com/apppasswords) de esa cuenta |
+| `CONTACT_TO_EMAIL` | Casilla que recibe los mensajes (si falta, usa `GMAIL_EMAIL_ADDRESS`) |
 
-## Learn More
+## Dónde editar el contenido
 
-To learn more about Next.js, take a look at the following resources:
+- **Textos:** `messages/es.json` y `messages/en.json`
+- **Proyectos, links, stack y redes:** `src/lib/content.ts`
+- **Capturas de proyectos:** `public/projects/*.webp` (1600 px de ancho)
+- **Colores y tipografía:** bloque `@theme` en `src/app/[locale]/globals.css`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Estructura
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+```
+src/
+  app/
+    [locale]/            layout, página, estilos e imagen para redes (opengraph-image)
+    actions/contact.ts   envío del formulario (validación, anti-spam, mail)
+    icon.png             favicon
+  components/            secciones del sitio
+  i18n/                  configuración de next-intl
+  lib/                   contenido y esquema del formulario
+  proxy.ts               redirección por idioma
+messages/                textos por idioma
+```
 
-## Deploy on Vercel
+## Scripts
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+- `npm run dev`: servidor de desarrollo
+- `npm run build`: build de producción
+- `npm run lint`: ESLint
